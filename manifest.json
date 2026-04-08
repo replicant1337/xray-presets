@@ -1,0 +1,6 @@
+   {
+     "version": "1.0",
+     "presets": [
+       {"name": "VLESS Reality", "file": "vless-tcp-reality.json", "type": "xray"},
+     ]
+   }
